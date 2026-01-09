@@ -1,0 +1,30 @@
+{
+    "Windows": [
+        "Visual Studio",
+        "7-Zip",
+        "Notepad++",
+        "PowerToys",
+        "Windows Terminal"
+    ],
+    "Linux": [
+        "GIMP",
+        "VLC",
+        "Kdenlive",
+        "Inkscape",
+        "htop"
+    ],
+    "General": [
+        "Visual Studio Code",
+        "Git",
+        "Docker",
+        "Node.js",
+        "Python",
+        "Discord",
+        "Firefox",
+        "Vivaldi",
+        "Zoom",
+        "OBS Studio",
+        "Postman",
+        "Bitwarden"
+    ]
+}
